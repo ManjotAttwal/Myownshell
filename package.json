@@ -1,0 +1,15 @@
+{
+  "name": "my-js-shell",
+  "version": "1.0.0",
+  "description": "A simple custom shell written in Node.js",
+  "main": "index.js",
+  "bin": {
+    "myjshell": "./index.js"
+  },
+  "keywords": ["shell", "terminal", "cli"],
+  "author": "You",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
